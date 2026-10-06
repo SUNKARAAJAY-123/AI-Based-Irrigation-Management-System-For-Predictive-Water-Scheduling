@@ -1241,7 +1241,8 @@ def get_ml_comparison_results(
             prod_path = os.path.join(os.path.dirname(__file__), "../../ml/production_model.json")
             if os.path.exists(prod_path):
                 with open(prod_path, "r") as pf:
-                    prod_model = json.load(pf).get("model", json.load(pf).get("production_model", "xgboost"))
+                    pf_data = json.load(pf)
+                    prod_model = pf_data.get("model") or pf_data.get("production_model") or "xgboost"
             
             # Map new model_comparison.json format to legacy format for frontend page.tsx
             legacy_results = []
