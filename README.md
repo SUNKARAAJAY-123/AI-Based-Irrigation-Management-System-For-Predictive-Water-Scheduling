@@ -1,3 +1,8 @@
+## 🚀 Live Demo
+
+Experience the live application here:
+👉 **[AI-Based Irrigation Management System (Live Demo)](https://ai-based-irrigation-management-syst.vercel.app/)**
+
 # AI-Based Irrigation Management System for Predictive Water Scheduling and Crop Optimization
 
 An advanced, production-ready system that leverages machine learning, weather forecasts, and soil moisture telemetry to deliver highly accurate irrigation recommendations. Featuring a modern Next.js PWA frontend with voice synthesis and recognition in regional languages powered by Sarvam AI, this application empowers farmers to optimize crop yields, reduce water consumption, and practice sustainable agriculture.
